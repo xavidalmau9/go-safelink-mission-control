@@ -7,11 +7,11 @@
   "loginEmail": "xavidalmau9@gmail.com",
   "liveSince": "2026-11-06",
   "timezone": "America/New_York",
-  "updatedAt": "2026-11-27T09:21:01-05:00",
+  "updatedAt": "2026-12-02T09:25:00-05:00",
   "dataWindow": {
    "from": "2026-11-04",
-   "to": "2026-11-27",
-   "label": "Nov 4-27, 2026 (Nov 26 final; Nov 27 partial, pulled ~9:20 AM ET)",
+   "to": "2026-12-02",
+   "label": "Nov 4-Dec 1, 2026 (Dec 1 final; Dec 2 partial row, pulled ~9:20 AM ET)",
    "granularity": "daily"
   },
   "identityVerificationDue": "2026-12-09",
@@ -23,7 +23,7 @@
   "applySnapMaxCpcUsd": 2,
   "displayMaxCpcUsd": 1,
   "mobileBidAdjustmentPct": 0,
-  "notes": "As of 2026-11-09: all Search ad group max CPCs $2.00; Competitor terms ad groups $1.00; keyword-level bid overrides cleared. As of 2026-11-12 pull: CA Search $56, US ex CA $24, CA Display $20, Demand Gen $20, CA Competitors $15 = $135/day. As of 2026-11-24 (set by Javier): SafeLink - CA - 0021 $80, SafeLink - US ex CA - 0020 $20, SafeLink - CA Competitors - 0024 $40, SafeLink - Tribal ex CA - 0017 $80. Paused SafeLink - CA Display - 0022 and SafeLink - CA Demand Gen - 0023 remain $20. Listed total $260/day. As of 2026-11-26 pull: SafeLink - US ex CA - 0020 budget shows $10/day (was $20); live Search total $210/day; paused 0022/0023 remain $20 each."
+  "notes": "As of 2026-11-09: all Search ad group max CPCs $2.00; Competitor terms ad groups $1.00; keyword-level bid overrides cleared. As of 2026-11-12 pull: CA Search $56, US ex CA $24, CA Display $20, Demand Gen $20, CA Competitors $15 = $135/day. As of 2026-11-24 (set by Javier): SafeLink - CA - 0021 $80, SafeLink - US ex CA - 0020 $20, SafeLink - CA Competitors - 0024 $40, SafeLink - Tribal ex CA - 0017 $80. Paused SafeLink - CA Display - 0022 and SafeLink - CA Demand Gen - 0023 remain $20. Listed total $260/day. As of 2026-11-26 pull: SafeLink - US ex CA - 0020 budget shows $10/day (was $20); live Search total $210/day; paused 0022/0023 remain $20 each. As of 2026-12-02 pull: SafeLink - CA - 0021 $60, US ex CA - 0020 $10, Tribal ex CA - 0017 $90, CA Competitors - 0024 $40; CA Display 0022 and Demand Gen 0023 paused ($20 each). Listed total $200/day on active campaigns."
  },
  "segments": [
   {
@@ -33,9 +33,9 @@
    "campaignId": "24426532464",
    "campaignName": "SafeLink - CA - 0021",
    "type": "Search",
-   "dailyBudgetUsd": 80,
+   "dailyBudgetUsd": 60,
    "targeting": "California only",
-   "status": "Eligible (Limited) - limited by budget",
+   "status": "Eligible (Limited by budget)",
    "maxCpcUsd": 2,
    "colorKey": "accent",
    "hex": "#38bdf8",
@@ -67,7 +67,7 @@
    "type": "Search",
    "dailyBudgetUsd": 10,
    "targeting": "All US except CA, NE, OR, SD",
-   "status": "Eligible (Limited) - limited by budget",
+   "status": "Eligible (Limited by budget)",
    "maxCpcUsd": 2,
    "colorKey": "green",
    "hex": "#34d399",
@@ -116,7 +116,7 @@
    "shortLabel": "TRIBAL",
    "campaignName": "SafeLink - Tribal ex CA - 0017",
    "type": "Search",
-   "dailyBudgetUsd": 80,
+   "dailyBudgetUsd": 90,
    "targeting": "Tribal areas excluding California",
    "status": "Eligible",
    "maxCpcUsd": 2,
@@ -127,30 +127,30 @@
  ],
  "overview": {
   "awaitingData": false,
-  "spendUsd": 3218.62,
-  "clicks": 4114,
-  "impressions": 114517,
-  "ctrPct": 3.59,
-  "avgCpcUsd": 0.78,
+  "spendUsd": 3713.51,
+  "clicks": 4527,
+  "impressions": 119034,
+  "ctrPct": 3.8,
+  "avgCpcUsd": 0.82,
   "enrollments": 4,
   "costPerEnrollmentUsd": 374.63,
   "conversions": 0,
-  "windowLabel": "Nov 4-27, 2026 (Nov 26 final; Nov 27 partial, pulled ~9:20 AM ET)",
+  "windowLabel": "Nov 4-Dec 1, 2026 (Dec 1 final; Dec 2 partial row, pulled ~9:20 AM ET)",
   "enrollmentsNote": "Pre-split combined (Nov 6\u20138 \u00b7 ABJ0020 shared by all campaigns); cost/enrollment = Nov 6-8 spend $351.67 / 4 (spend per report date recomputed from real Google Ads daily data Nov 12 1PM ET) (spend per report date recomputed from real Google Ads daily data Nov 12 3PM ET)",
   "enrollmentsScope": "pre_split_all"
  },
  "bySegment": {
   "ca_search": {
    "awaitingData": false,
-   "spendUsd": 1773.4,
-   "clicks": 1350,
-   "impressions": 8996,
-   "ctrPct": 15.01,
+   "spendUsd": 2077.46,
+   "clicks": 1591,
+   "impressions": 10812,
+   "ctrPct": 14.72,
    "avgCpcUsd": 1.31,
    "enrollments": 20,
    "costPerEnrollmentUsd": 73.91,
    "conversions": 0,
-   "status": "Enabled; Eligible (Limited) - Limited by budget (budget $80/day)",
+   "status": "Enabled; Eligible (Limited by budget) (budget $60/day)",
    "dailyAds": [
     {
      "date": "2026-11-06",
@@ -328,6 +328,48 @@
      "avgCpcUsd": 0,
      "spendUsd": 0,
      "note": "Partial, as of ~9:20 AM ET Nov 27; reporting not real-time."
+    },
+    {
+     "date": "2026-11-28",
+     "impressions": 427,
+     "clicks": 63,
+     "spendUsd": 94.46,
+     "ctrPct": 14.75,
+     "avgCpcUsd": 1.5
+    },
+    {
+     "date": "2026-11-29",
+     "impressions": 638,
+     "clicks": 67,
+     "spendUsd": 86.96,
+     "ctrPct": 10.5,
+     "avgCpcUsd": 1.3
+    },
+    {
+     "date": "2026-11-30",
+     "impressions": 353,
+     "clicks": 50,
+     "spendUsd": 60.0,
+     "ctrPct": 14.16,
+     "avgCpcUsd": 1.2
+    },
+    {
+     "date": "2026-12-01",
+     "impressions": 398,
+     "clicks": 61,
+     "spendUsd": 62.64,
+     "ctrPct": 15.33,
+     "avgCpcUsd": 1.03
+    },
+    {
+     "date": "2026-12-02",
+     "impressions": 0,
+     "clicks": 0,
+     "spendUsd": 0,
+     "ctrPct": 0,
+     "avgCpcUsd": 0,
+     "partial": true,
+     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
     }
    ],
    "adGroupPerformance": [
@@ -959,15 +1001,15 @@
   },
   "nationwide": {
    "awaitingData": false,
-   "spendUsd": 806.33,
-   "clicks": 668,
-   "impressions": 4661,
-   "ctrPct": 14.33,
-   "avgCpcUsd": 1.21,
+   "spendUsd": 833.67,
+   "clicks": 726,
+   "impressions": 5160,
+   "ctrPct": 14.07,
+   "avgCpcUsd": 1.15,
    "enrollments": 20,
    "costPerEnrollmentUsd": 32.19,
    "conversions": 0,
-   "status": "Enabled; Eligible (Limited) - Limited by budget (budget $10/day)",
+   "status": "Enabled; Eligible (Limited by budget) (budget $10/day)",
    "dailyAds": [
     {
      "date": "2026-11-06",
@@ -1145,6 +1187,48 @@
      "avgCpcUsd": 0,
      "spendUsd": 0,
      "note": "Partial, as of ~9:20 AM ET Nov 27; reporting not real-time."
+    },
+    {
+     "date": "2026-11-28",
+     "impressions": 0,
+     "clicks": 0,
+     "spendUsd": 0,
+     "ctrPct": 0,
+     "avgCpcUsd": 0
+    },
+    {
+     "date": "2026-11-29",
+     "impressions": 0,
+     "clicks": 0,
+     "spendUsd": 0,
+     "ctrPct": 0,
+     "avgCpcUsd": 0
+    },
+    {
+     "date": "2026-11-30",
+     "impressions": 339,
+     "clicks": 34,
+     "spendUsd": 16.66,
+     "ctrPct": 10.03,
+     "avgCpcUsd": 0.49
+    },
+    {
+     "date": "2026-12-01",
+     "impressions": 160,
+     "clicks": 24,
+     "spendUsd": 10.68,
+     "ctrPct": 15.0,
+     "avgCpcUsd": 0.45
+    },
+    {
+     "date": "2026-12-02",
+     "impressions": 0,
+     "clicks": 0,
+     "spendUsd": 0,
+     "ctrPct": 0,
+     "avgCpcUsd": 0,
+     "partial": true,
+     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
     }
    ],
    "adGroupPerformance": [
@@ -1845,11 +1929,11 @@
    "costPerEnrollmentUsd": 22.81,
    "conversions": 0,
    "awaitingData": false,
-   "spendUsd": 165.6,
-   "clicks": 208,
-   "impressions": 3776,
-   "ctrPct": 5.51,
-   "avgCpcUsd": 0.8,
+   "spendUsd": 265.34,
+   "clicks": 276,
+   "impressions": 5342,
+   "ctrPct": 5.17,
+   "avgCpcUsd": 0.96,
    "status": "Enabled; Eligible (budget $40/day)",
    "dailyAds": [
     {
@@ -2028,6 +2112,48 @@
      "avgCpcUsd": 0,
      "spendUsd": 0,
      "note": "Partial, as of ~9:20 AM ET Nov 27; reporting not real-time."
+    },
+    {
+     "date": "2026-11-28",
+     "impressions": 46,
+     "clicks": 0,
+     "spendUsd": 0,
+     "ctrPct": 0.0,
+     "avgCpcUsd": 0
+    },
+    {
+     "date": "2026-11-29",
+     "impressions": 0,
+     "clicks": 0,
+     "spendUsd": 0,
+     "ctrPct": 0,
+     "avgCpcUsd": 0
+    },
+    {
+     "date": "2026-11-30",
+     "impressions": 482,
+     "clicks": 20,
+     "spendUsd": 29.74,
+     "ctrPct": 4.15,
+     "avgCpcUsd": 1.49
+    },
+    {
+     "date": "2026-12-01",
+     "impressions": 1038,
+     "clicks": 48,
+     "spendUsd": 70.0,
+     "ctrPct": 4.62,
+     "avgCpcUsd": 1.46
+    },
+    {
+     "date": "2026-12-02",
+     "impressions": 130,
+     "clicks": 11,
+     "spendUsd": 16.12,
+     "ctrPct": 8.46,
+     "avgCpcUsd": 1.47,
+     "partial": true,
+     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
     }
    ],
    "adGroupPerformance": [
@@ -2184,15 +2310,57 @@
      "avgCpcUsd": 1.2,
      "spendUsd": 1.2,
      "note": "Partial, as of ~9:20 AM ET Nov 27; reporting not real-time."
+    },
+    {
+     "date": "2026-11-28",
+     "impressions": 117,
+     "clicks": 10,
+     "spendUsd": 10.75,
+     "ctrPct": 8.55,
+     "avgCpcUsd": 1.07
+    },
+    {
+     "date": "2026-11-29",
+     "impressions": 88,
+     "clicks": 3,
+     "spendUsd": 3.19,
+     "ctrPct": 3.41,
+     "avgCpcUsd": 1.06
+    },
+    {
+     "date": "2026-11-30",
+     "impressions": 172,
+     "clicks": 11,
+     "spendUsd": 13.05,
+     "ctrPct": 6.4,
+     "avgCpcUsd": 1.19
+    },
+    {
+     "date": "2026-12-01",
+     "impressions": 259,
+     "clicks": 22,
+     "spendUsd": 36.76,
+     "ctrPct": 8.49,
+     "avgCpcUsd": 1.67
+    },
+    {
+     "date": "2026-12-02",
+     "impressions": 51,
+     "clicks": 6,
+     "spendUsd": 9.75,
+     "ctrPct": 11.76,
+     "avgCpcUsd": 1.62,
+     "partial": true,
+     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
     }
    ],
    "awaitingData": false,
-   "spendUsd": 128.07,
-   "clicks": 119,
-   "impressions": 1138,
-   "ctrPct": 10.46,
-   "avgCpcUsd": 1.08,
-   "status": "Enabled; Eligible (budget $80/day)",
+   "spendUsd": 191.82,
+   "clicks": 165,
+   "impressions": 1774,
+   "ctrPct": 9.3,
+   "avgCpcUsd": 1.16,
+   "status": "Enabled; Eligible (budget $90/day)",
    "adGroupPerformance": [
     {
      "name": "Apply / Qualify",
@@ -2483,6 +2651,52 @@
    "ctrPct": 1.75,
    "avgCpcUsd": 1.2,
    "note": "Final per Google Ads (Nov 28 8:40 AM ET); by campaign 0021 119.07, 0020 12.34, 0024 4.90, 0017 6.49."
+  },
+  {
+   "date": "2026-11-28",
+   "impressions": 590,
+   "clicks": 73,
+   "spendUsd": 105.21,
+   "ctrPct": 12.37,
+   "avgCpcUsd": 1.44,
+   "note": "Final per Google Ads (Dec 2 ~9:20 AM ET pull); sum of 0021, 0020, 0017, 0024."
+  },
+  {
+   "date": "2026-11-29",
+   "impressions": 726,
+   "clicks": 70,
+   "spendUsd": 90.14999999999999,
+   "ctrPct": 9.64,
+   "avgCpcUsd": 1.29,
+   "note": "Final per Google Ads (Dec 2 ~9:20 AM ET pull); sum of 0021, 0020, 0017, 0024."
+  },
+  {
+   "date": "2026-11-30",
+   "impressions": 1346,
+   "clicks": 115,
+   "spendUsd": 119.44999999999999,
+   "ctrPct": 8.54,
+   "avgCpcUsd": 1.04,
+   "note": "Final per Google Ads (Dec 2 ~9:20 AM ET pull); sum of 0021, 0020, 0017, 0024."
+  },
+  {
+   "date": "2026-12-01",
+   "impressions": 1855,
+   "clicks": 155,
+   "spendUsd": 180.07999999999998,
+   "ctrPct": 8.36,
+   "avgCpcUsd": 1.16,
+   "note": "Final per Google Ads (Dec 2 ~9:20 AM ET pull); sum of 0021, 0020, 0017, 0024."
+  },
+  {
+   "date": "2026-12-02",
+   "impressions": 181,
+   "clicks": 17,
+   "spendUsd": 25.87,
+   "ctrPct": 9.39,
+   "avgCpcUsd": 1.52,
+   "partial": true,
+   "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
   }
  ],
  "keywords": [
@@ -4272,6 +4486,10 @@
   {
    "date": "2026-11-27",
    "summary": "Dashboard refresh 9:20 AM ET (read-only): Nov 21-26 daily rows finalized and Nov 27 partial row added for 0021, 0020, 0017 Tribal and 0024. Nov 21-27 campaigns, keywords, devices and flags added to pull notes. Nothing changed in the account."
+  },
+  {
+   "date": "2026-12-02",
+   "summary": "Dashboard refresh 9:25 AM ET (read-only): Nov 28-Dec 1 daily rows finalized for 0021, 0020, 0017 Tribal and 0024, Dec 2 partial row added. Totals extended through Dec 1. Campaigns, ad groups, keywords, devices, regions and flags for Nov 25-Dec 2 added to pull notes. Nothing changed in the account."
   }
  ],
  "displayExclusions": [
@@ -8998,6 +9216,412 @@
     "cost": 21.69
    }
   ],
-  "stateDataNote_Nov27": "Nov 27 pull: Google Ads offered no user-location (state/region) segment for the nationwide campaign this run; 0020 is a single United States target, so per-state split not available. CA campaigns = California only. 0017 Tribal serves ZIP/Alaska targets (top: NM 87121 $9.51, Alaska $6.63, OK ZIPs). Regional table from Nov 26 pull kept. Display placements: none (paused, $0)."
+  "stateDataNote_Nov27": "Nov 27 pull: Google Ads offered no user-location (state/region) segment for the nationwide campaign this run; 0020 is a single United States target, so per-state split not available. CA campaigns = California only. 0017 Tribal serves ZIP/Alaska targets (top: NM 87121 $9.51, Alaska $6.63, OK ZIPs). Regional table from Nov 26 pull kept. Display placements: none (paused, $0).",
+  "pulledAt_Dec2_920am": "2026-12-02T09:25:00-05:00",
+  "adStatus_Dec2_920am": "No disapproved ads. 0021 and 0020 Eligible (Limited by budget); 0017 Tribal and 0024 Competitors Eligible; 0022 and 0023 paused. Ad group Seniors / disabled - 0021: Eligible (Limited), all ads limited by policy. Ad group Near me / providers - 0021 is paused. Account notices: advertiser verification (logos), tagging appointment, ad credit offer, payment threshold updated. Google recommendation: optimize budgets (+8.6%).",
+  "flaggedSearchTerms_Dec2_920am": "Nov 25-Dec 2: competitor terms in 0024 as intended (airtalk wireless $47.20, tag mobile $23.62, assurance wireless $12.38, airtalk wireless free phone $4.68). Competitor leakage outside 0024: airtalk wireless free phone in 0017 Tribal $3.10, air talk phones in 0017 $2.00, airvoice wireless in 0021 Near me (paused group) ~$3.48. Off-state: free cell phone new york state in 0021 Near me $1.72. Listed search-term cost $632 of $891; remainder hidden low-volume.",
+  "campaigns_Nov25_Dec2": [
+   {
+    "campaign": "CA 0021 (24426532464)",
+    "budget": 60,
+    "status": "Eligible (Limited by budget)",
+    "cost": 586.09,
+    "impr": 3432,
+    "clicks": 428,
+    "ctr": 0.1247,
+    "cpc": 1.37
+   },
+   {
+    "campaign": "US ex CA 0020 (24431672876)",
+    "budget": 10,
+    "status": "Eligible (Limited by budget)",
+    "cost": 69.55,
+    "impr": 1119,
+    "clicks": 124,
+    "ctr": 0.1108,
+    "cpc": 0.56
+   },
+   {
+    "campaign": "Tribal ex CA 0017",
+    "budget": 90,
+    "status": "Eligible",
+    "cost": 113.05,
+    "impr": 1167,
+    "clicks": 87,
+    "ctr": 0.0746,
+    "cpc": 1.3
+   },
+   {
+    "campaign": "CA Competitors 0024 (24455566316)",
+    "budget": 40,
+    "status": "Eligible",
+    "cost": 122.75,
+    "impr": 2114,
+    "clicks": 86,
+    "ctr": 0.0407,
+    "cpc": 1.43
+   },
+   {
+    "campaign": "CA Display 0022 (24440250130)",
+    "budget": 20,
+    "status": "Paused",
+    "cost": 0
+   },
+   {
+    "campaign": "CA Demand Gen 0023 (24458579422)",
+    "budget": 20,
+    "status": "Paused",
+    "cost": 0
+   }
+  ],
+  "adGroups_Nov25_Dec2": {
+   "cols": "campaign, adgroup, impr, clicks, cost, status",
+   "rows": [
+    [
+     "CA 0021",
+     "Near me / providers",
+     1095,
+     144,
+     240.12,
+     "Paused"
+    ],
+    [
+     "CA 0021",
+     "Apply / sign up (high intent)",
+     1120,
+     126,
+     168.71,
+     "Eligible"
+    ],
+    [
+     "US ex CA 0020",
+     "Lifeline program",
+     916,
+     109,
+     59.7,
+     "Eligible"
+    ],
+    [
+     "CA 0021",
+     "Low income",
+     744,
+     89,
+     102.4,
+     "Eligible"
+    ],
+    [
+     "CA Competitors 0024",
+     "Competitors",
+     2114,
+     86,
+     122.75,
+     "Eligible"
+    ],
+    [
+     "Tribal 0017",
+     "Apply / Qualify",
+     669,
+     49,
+     63.91,
+     "Eligible"
+    ],
+    [
+     "Tribal 0017",
+     "General Lifeline",
+     485,
+     36,
+     46.42,
+     "Eligible"
+    ],
+    [
+     "CA 0021",
+     "Free government phone (general)",
+     203,
+     36,
+     37.96,
+     "Eligible"
+    ],
+    [
+     "CA 0021",
+     "Medicaid / SSI",
+     134,
+     21,
+     24.61,
+     "Eligible"
+    ],
+    [
+     "CA 0021",
+     "SNAP / EBT / Food stamps",
+     91,
+     7,
+     6.83,
+     "Eligible"
+    ],
+    [
+     "US ex CA 0020",
+     "Apply / sign up (high intent)",
+     84,
+     6,
+     3.34,
+     "Eligible"
+    ],
+    [
+     "US ex CA 0020",
+     "Near me / providers",
+     79,
+     6,
+     5.29,
+     "Eligible"
+    ],
+    [
+     "CA 0021",
+     "Seniors / disabled",
+     45,
+     5,
+     5.46,
+     "Eligible (Limited) - all ads limited by policy"
+    ],
+    [
+     "Tribal 0017",
+     "Tribal Lifeline",
+     13,
+     2,
+     2.72,
+     "Eligible"
+    ],
+    [
+     "US ex CA 0020",
+     "SNAP / EBT / Food stamps",
+     16,
+     1,
+     0.49,
+     "Eligible"
+    ],
+    [
+     "US ex CA 0020",
+     "Medicaid / SSI",
+     6,
+     1,
+     0.35,
+     "Eligible"
+    ]
+   ]
+  },
+  "topKeywordsByCost_Nov25_Dec2": {
+   "cols": "keyword,match,campaign,adgroup,status,clicks,cost,cpc",
+   "rows": [
+    [
+     "\"list of free government cell phones\"",
+     "phrase",
+     "CA 0021",
+     "Near me / providers (PAUSED)",
+     "Not eligible-ad group paused",
+     82,
+     137.48,
+     1.68
+    ],
+    [
+     "\"lifeline application\"",
+     "phrase",
+     "CA 0021",
+     "Apply / sign up (high intent)",
+     "Eligible(Limited)",
+     97,
+     132.22,
+     1.36
+    ],
+    [
+     "\"list of lifeline providers\"",
+     "phrase",
+     "CA 0021",
+     "Near me / providers (PAUSED)",
+     "Not eligible-ad group paused",
+     36,
+     61.19,
+     1.7
+    ],
+    [
+     "[airtalk wireless]",
+     "exact",
+     "CA Competitors 0024",
+     "Competitors",
+     "Eligible(Limited) below first page bid $3.03",
+     38,
+     54.88,
+     1.44
+    ],
+    [
+     "[lifeline program]",
+     "exact",
+     "US ex CA 0020",
+     "Lifeline program",
+     "Eligible(Limited)",
+     62,
+     33.16,
+     0.53
+    ],
+    [
+     "[lifeline application]",
+     "exact",
+     "CA 0021",
+     "Apply / sign up (high intent)",
+     "Eligible(Limited)",
+     23,
+     30.25,
+     1.32
+    ],
+    [
+     "\"list of free government phones\"",
+     "phrase",
+     "CA 0021",
+     "Near me / providers (PAUSED)",
+     "Not eligible",
+     16,
+     27.23,
+     1.7
+    ],
+    [
+     "\"phone for low income people\"",
+     "phrase",
+     "CA 0021",
+     "Low income",
+     "Eligible",
+     23,
+     26.55,
+     1.15
+    ],
+    [
+     "\"lifeline application\"",
+     "phrase",
+     "Tribal 0017",
+     "Apply / Qualify",
+     "Eligible(Limited)",
+     19,
+     23.68,
+     1.25
+    ],
+    [
+     "[tag mobile]",
+     "exact",
+     "CA Competitors 0024",
+     "Competitors",
+     "Eligible(Limited)",
+     17,
+     23.62,
+     1.39
+    ],
+    [
+     "\"lifeline medicaid phone\"",
+     "phrase",
+     "CA 0021",
+     "Medicaid / SSI",
+     "Eligible",
+     19,
+     22.93,
+     1.21
+    ],
+    [
+     "\"airtalk wireless\"",
+     "phrase",
+     "CA Competitors 0024",
+     "Competitors",
+     "Eligible(Limited)",
+     14,
+     20.08,
+     1.43
+    ],
+    [
+     "\"free cell phone program for low income\"",
+     "phrase",
+     "CA 0021",
+     "Low income",
+     "Eligible",
+     17,
+     19.39,
+     1.14
+    ],
+    [
+     "\"phone program for low income\"",
+     "phrase",
+     "CA 0021",
+     "Low income",
+     "Eligible(Limited)",
+     16,
+     18.27,
+     1.14
+    ],
+    [
+     "[apply for lifeline]",
+     "exact",
+     "Tribal 0017",
+     "Apply / Qualify",
+     "Eligible(Limited)",
+     10,
+     13.65,
+     1.37
+    ]
+   ]
+  },
+  "deviceSplit_Nov25_Dec2": {
+   "US ex CA 0020": {
+    "computers": [
+     14,
+     7.71
+    ],
+    "mobile": [
+     108,
+     60.6
+    ],
+    "tablet": [
+     2,
+     1.24
+    ]
+   },
+   "Tribal 0017": {
+    "computers": [
+     6,
+     9.77
+    ],
+    "mobile": [
+     79,
+     100.37
+    ],
+    "tablet": [
+     2,
+     2.91
+    ]
+   },
+   "CA Competitors 0024": {
+    "computers": [
+     9,
+     12.82
+    ],
+    "mobile": [
+     75,
+     107.44
+    ],
+    "tablet": [
+     2,
+     2.49
+    ]
+   },
+   "CA 0021": {
+    "computers": [
+     35,
+     47.36
+    ],
+    "mobile": [
+     375,
+     512.76
+    ],
+    "tablet": [
+     18,
+     25.97
+    ]
+   }
+  },
+  "stateDataNote_Dec2": " (User location) clicks/impr/cost, Nov25-Dec2, top by clicks (page 1 of 2; 14 more rows each <=1 click)\nCA 0021: California 365/2853/$502.21; SF Bay Area 48/474/$64.39; Silicon Valley 15/105/$19.49\nCA Competitors 0024: California 65/1728/$93.15; SF Bay Area 17/297/$24.18; Silicon Valley 4/89/$5.42\nTribal 0017: Alaska 17/304/$24.98; Washington 15/205/$18.24; New Mexico 13/153/$15.58; Oklahoma 12/151/$13.66; Minnesota 8/62/$12.26; South Dakota 6/83/$8.12; Montana 4/71/$5.40; Wyoming 4/23/$5.45; Michigan 3/65/$4.05; North Dakota 3/12/$3.12; Utah 1/30/$1.09; Wisconsin 1/7/$1.10\nUS ex CA 0020: Georgia 13/64/$6.74; N Carolina 12/73/$6.65; Florida 9/128/$5.73; Michigan 9/56/$5.14; Illinois 8/82/$4.02; Minnesota 8/25/$4.16; Massachusetts 6/42/$3.55; Connecticut 5/16/$2.53; Texas 5/34/$3.16; Washington 5/51/$2.65; Wisconsin 5/36/$2.78; Kentucky 4/39/$2.19; New Jersey 4/31/$2.39; S Carolina 4/38/$2.43\nCITIES (clicks/impr/cost): CA0021: Los Angeles 47/430/$67.89; Sacramento 19/108/$26.20; San Diego 17/113/$22.87; San Francisco 17/153/$21.39; Fresno 10/85/$14.01; Alhambra 8/15/$10.55; San Jose 8/74/$10.64; Modesto 7/54/$10.17; Murrieta 7/15/$8.85; Oakland 7/53/$10.77; Riverside 7/38/$9.56; Stockton 7/47/$8.92; Santa Fe Springs 6/13/$10.29\nCA Comp 0024: Los Angeles 10/290/$14.75; San Francisco 9/120/$12.32; Hemet 4/17/$5.96; Lodi 3/11/$4.49; Oildale 3/18/$4.46; Sacramento 3/73/$4.46; San Jose 3/77/$3.94\nTribal 0017: Anchorage 11/164/$16.59; Tulalip Bay 6/29/$6.73; Peralta 5/25/$5.23; Albuquerque 3/44/$5.06\nUS ex CA 0020: Houston 4/9/$2.52\n",
+  "displayFlags_Dec2": "none (Display paused, no placements/data)",
+  "dec2PartialNote": "Dec 2 rows are partial (pulled ~9:20 AM ET): 0021 had $0 spend/0 impressions so far, 0020 $0, 0017 $9.75, 0024 $16.12. Dec 2 is excluded from segment and overview totals until final."
  }
 }
