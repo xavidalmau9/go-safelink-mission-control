@@ -7,18 +7,18 @@
   "loginEmail": "xavidalmau9@gmail.com",
   "liveSince": "2026-11-06",
   "timezone": "America/New_York",
-  "updatedAt": "2026-12-02T09:25:00-05:00",
+  "updatedAt": "2026-12-03T09:40:00-05:00",
   "dataWindow": {
    "from": "2026-11-04",
-   "to": "2026-12-02",
-   "label": "Nov 4-Dec 1, 2026 (Dec 1 final; Dec 2 partial row, pulled ~9:20 AM ET)",
+   "to": "2026-12-03",
+   "label": "Nov 4-Dec 2, 2026 (Dec 2 final; Dec 3 partial row, pulled ~9:30 AM ET)",
    "granularity": "daily"
   },
   "identityVerificationDue": "2026-12-09",
   "notes": "No Google Ads conversion tracking (conversions always 0). Enrollments come from SafeLink reports by promo code from 2026-11-09: ABJ0020=Nationwide, ABJ0021=CA Search, ABJ0022=CA Display, ABJ0023=CA Demand Gen. Promo-code split went live about 3:40 PM ET on 2026-11-09 (Nov 9 per-code spend is a full-day approximation). Pre-split Nov 6\u20138 rows used shared ABJ0020 and stay segment \"all\". Daily trend charts start from this snapshot until a daily series is pasted. State/region spend comes from the User locations report (see pullNotes.spendByRegion). Identity verification due 2026-12-09."
  },
  "budgets": {
-  "dailyTotalUsd": 260,
+  "dailyTotalUsd": 200,
   "searchMaxCpcUsd": 2,
   "applySnapMaxCpcUsd": 2,
   "displayMaxCpcUsd": 1,
@@ -33,7 +33,7 @@
    "campaignId": "24426532464",
    "campaignName": "SafeLink - CA - 0021",
    "type": "Search",
-   "dailyBudgetUsd": 60,
+   "dailyBudgetUsd": 50,
    "targeting": "California only",
    "status": "Eligible (Limited by budget)",
    "maxCpcUsd": 2,
@@ -107,7 +107,7 @@
    "notes": "",
    "campaignName": "SafeLink - CA Competitors - 0024",
    "promoCode": "ABJ0024",
-   "dailyBudgetUsd": 40,
+   "dailyBudgetUsd": 20,
    "status": "Eligible"
   },
   {
@@ -116,7 +116,7 @@
    "shortLabel": "TRIBAL",
    "campaignName": "SafeLink - Tribal ex CA - 0017",
    "type": "Search",
-   "dailyBudgetUsd": 90,
+   "dailyBudgetUsd": 120,
    "targeting": "Tribal areas excluding California",
    "status": "Eligible",
    "maxCpcUsd": 2,
@@ -127,30 +127,30 @@
  ],
  "overview": {
   "awaitingData": false,
-  "spendUsd": 3713.51,
-  "clicks": 4527,
-  "impressions": 119034,
-  "ctrPct": 3.8,
-  "avgCpcUsd": 0.82,
+  "spendUsd": 3859.49,
+  "clicks": 4654,
+  "impressions": 120524,
+  "ctrPct": 3.86,
+  "avgCpcUsd": 0.83,
   "enrollments": 4,
   "costPerEnrollmentUsd": 374.63,
   "conversions": 0,
-  "windowLabel": "Nov 4-Dec 1, 2026 (Dec 1 final; Dec 2 partial row, pulled ~9:20 AM ET)",
+  "windowLabel": "Nov 4-Dec 2, 2026 (Dec 2 final; Dec 3 partial row, pulled ~9:30 AM ET)",
   "enrollmentsNote": "Pre-split combined (Nov 6\u20138 \u00b7 ABJ0020 shared by all campaigns); cost/enrollment = Nov 6-8 spend $351.67 / 4 (spend per report date recomputed from real Google Ads daily data Nov 12 1PM ET) (spend per report date recomputed from real Google Ads daily data Nov 12 3PM ET)",
   "enrollmentsScope": "pre_split_all"
  },
  "bySegment": {
   "ca_search": {
    "awaitingData": false,
-   "spendUsd": 2077.46,
-   "clicks": 1591,
-   "impressions": 10812,
-   "ctrPct": 14.72,
-   "avgCpcUsd": 1.31,
+   "spendUsd": 2130.58,
+   "clicks": 1648,
+   "impressions": 11398,
+   "ctrPct": 14.46,
+   "avgCpcUsd": 1.29,
    "enrollments": 20,
    "costPerEnrollmentUsd": 73.91,
    "conversions": 0,
-   "status": "Enabled; Eligible (Limited by budget) (budget $60/day)",
+   "status": "Enabled; Eligible (Limited by budget) (budget $50/day)",
    "dailyAds": [
     {
      "date": "2026-11-06",
@@ -363,13 +363,22 @@
     },
     {
      "date": "2026-12-02",
+     "impressions": 586,
+     "clicks": 57,
+     "spendUsd": 53.12,
+     "ctrPct": 9.73,
+     "avgCpcUsd": 0.93,
+     "note": "Final per Google Ads (Dec 3 ~9:30 AM ET pull)."
+    },
+    {
+     "date": "2026-12-03",
      "impressions": 0,
      "clicks": 0,
-     "spendUsd": 0,
+     "spendUsd": 0.0,
      "ctrPct": 0,
      "avgCpcUsd": 0,
      "partial": true,
-     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
+     "note": "Partial day, pulled ~9:30 AM ET Dec 3; not included in segment/overview totals yet."
     }
    ],
    "adGroupPerformance": [
@@ -562,40 +571,40 @@
    "devices": [
     {
      "device": "Mobile",
-     "clicks": 67,
-     "spendUsd": 88.36
+     "clicks": 103,
+     "spendUsd": 100.47
     },
     {
      "device": "Computer",
-     "clicks": 8,
-     "spendUsd": 10.56
+     "clicks": 10,
+     "spendUsd": 10.08
     },
     {
      "device": "Tablet",
-     "clicks": 1,
-     "spendUsd": 1.73
+     "clicks": 5,
+     "spendUsd": 5.21
     }
    ],
    "statePerformance": [
     {
      "state": "California (incl. Bay Area/Silicon Valley regions)",
-     "clicks": 677,
-     "spendUsd": 909.59,
+     "clicks": 1592,
+     "spendUsd": 2351.43,
      "regions": [
       {
        "state": "California",
-       "clicks": 585,
-       "spendUsd": 782.69
+       "clicks": 1382,
+       "spendUsd": 2043.41
       },
       {
        "state": "San Francisco Bay Area",
-       "clicks": 74,
-       "spendUsd": 102.08
+       "clicks": 166,
+       "spendUsd": 244.25
       },
       {
        "state": "Silicon Valley",
-       "clicks": 18,
-       "spendUsd": 24.82
+       "clicks": 44,
+       "spendUsd": 63.77
       }
      ]
     }
@@ -654,7 +663,8 @@
     }
    ],
    "topCitiesNote": "All-time Nov 4-23 pull, ~9:30 AM ET Nov 23 (list mixes campaigns for 0021 city rows only as shown).",
-   "statePerformanceNote": "Last 7 days (Nov 18-24), Report editor, Region (User location). Total across the four live campaigns: 1,155 clicks, $1,447.72. CA campaigns resolve to CA metro-style regions (California / San Francisco Bay Area / Silicon Valley), not other states. SafeLink - CA Display - 0022 and SafeLink - CA Demand Gen - 0023 were paused and were not in this region report; prior rows kept."
+   "statePerformanceNote": "Nov 6-Dec 3 (pulled ~9:30 AM ET Dec 3), Report editor, Region (User location). Region view only; no city data this pull (prior city list kept).",
+   "devicesNote": "Dec 1-3 (Dec 3 partial), pulled ~9:30 AM ET Dec 3."
   },
   "ca_display": {
    "awaitingData": false,
@@ -1001,11 +1011,11 @@
   },
   "nationwide": {
    "awaitingData": false,
-   "spendUsd": 833.67,
-   "clicks": 726,
-   "impressions": 5160,
-   "ctrPct": 14.07,
-   "avgCpcUsd": 1.15,
+   "spendUsd": 844.18,
+   "clicks": 749,
+   "impressions": 5362,
+   "ctrPct": 13.97,
+   "avgCpcUsd": 1.13,
    "enrollments": 20,
    "costPerEnrollmentUsd": 32.19,
    "conversions": 0,
@@ -1222,13 +1232,22 @@
     },
     {
      "date": "2026-12-02",
+     "impressions": 202,
+     "clicks": 23,
+     "spendUsd": 10.51,
+     "ctrPct": 11.39,
+     "avgCpcUsd": 0.46,
+     "note": "Final per Google Ads (Dec 3 ~9:30 AM ET pull)."
+    },
+    {
+     "date": "2026-12-03",
      "impressions": 0,
      "clicks": 0,
-     "spendUsd": 0,
+     "spendUsd": 0.0,
      "ctrPct": 0,
      "avgCpcUsd": 0,
      "partial": true,
-     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
+     "note": "Partial day, pulled ~9:30 AM ET Dec 3; not included in segment/overview totals yet."
     }
    ],
    "adGroupPerformance": [
@@ -1394,180 +1413,220 @@
    "devices": [
     {
      "device": "Mobile",
-     "clicks": 28,
-     "spendUsd": 21.5
+     "clicks": 38,
+     "spendUsd": 17.05
     },
     {
      "device": "Computer",
-     "clicks": 3,
-     "spendUsd": 2.89
+     "clicks": 8,
+     "spendUsd": 3.76
     },
     {
      "device": "Tablet",
      "clicks": 1,
-     "spendUsd": 0.56
+     "spendUsd": 0.38
     }
    ],
    "statePerformance": [
     {
      "state": "Texas",
-     "clicks": 29,
-     "spendUsd": 30.91
+     "clicks": 72,
+     "spendUsd": 88.22
     },
     {
      "state": "New York",
-     "clicks": 21,
-     "spendUsd": 23.64
-    },
-    {
-     "state": "Florida",
-     "clicks": 20,
-     "spendUsd": 19.82
+     "clicks": 43,
+     "spendUsd": 57.84
     },
     {
      "state": "North Carolina",
-     "clicks": 16,
-     "spendUsd": 18.46
-    },
-    {
-     "state": "Illinois",
-     "clicks": 14,
-     "spendUsd": 17.04
-    },
-    {
-     "state": "Wisconsin",
-     "clicks": 12,
-     "spendUsd": 16.23
-    },
-    {
-     "state": "Ohio",
-     "clicks": 10,
-     "spendUsd": 11.62
-    },
-    {
-     "state": "Colorado",
-     "clicks": 7,
-     "spendUsd": 11.01
-    },
-    {
-     "state": "Virginia",
-     "clicks": 7,
-     "spendUsd": 10.89
-    },
-    {
-     "state": "Kentucky",
-     "clicks": 7,
-     "spendUsd": 10.59
-    },
-    {
-     "state": "Tennessee",
-     "clicks": 8,
-     "spendUsd": 10.52
-    },
-    {
-     "state": "Louisiana",
-     "clicks": 7,
-     "spendUsd": 9.7
+     "clicks": 49,
+     "spendUsd": 54.92
     },
     {
      "state": "Pennsylvania",
-     "clicks": 8,
-     "spendUsd": 9.55
+     "clicks": 29,
+     "spendUsd": 53.0
     },
     {
-     "state": "Missouri",
-     "clicks": 6,
-     "spendUsd": 9.28
+     "state": "Florida",
+     "clicks": 43,
+     "spendUsd": 47.32
     },
     {
-     "state": "Arizona",
-     "clicks": 7,
-     "spendUsd": 8.94
+     "state": "Ohio",
+     "clicks": 26,
+     "spendUsd": 35.13
     },
     {
-     "state": "Alabama",
-     "clicks": 6,
-     "spendUsd": 8.1
+     "state": "Illinois",
+     "clicks": 33,
+     "spendUsd": 32.9
     },
     {
-     "state": "Mississippi",
-     "clicks": 6,
-     "spendUsd": 8.07
-    },
-    {
-     "state": "South Carolina",
-     "clicks": 9,
-     "spendUsd": 7.7
-    },
-    {
-     "state": "Washington",
-     "clicks": 7,
-     "spendUsd": 7.66
-    },
-    {
-     "state": "New Jersey",
-     "clicks": 8,
-     "spendUsd": 7.31
+     "state": "Wisconsin",
+     "clicks": 25,
+     "spendUsd": 29.94
     },
     {
      "state": "Georgia",
-     "clicks": 7,
-     "spendUsd": 6.69
+     "clicks": 31,
+     "spendUsd": 28.8
     },
     {
-     "state": "Kansas",
-     "clicks": 7,
-     "spendUsd": 6.65
+     "state": "Kentucky",
+     "clicks": 22,
+     "spendUsd": 27.36
     },
     {
-     "state": "Iowa",
-     "clicks": 4,
-     "spendUsd": 6.24
-    },
-    {
-     "state": "Maryland",
-     "clicks": 7,
-     "spendUsd": 6.18
-    },
-    {
-     "state": "Oklahoma",
-     "clicks": 4,
-     "spendUsd": 5.8
-    },
-    {
-     "state": "Massachusetts",
-     "clicks": 5,
-     "spendUsd": 5.35
-    },
-    {
-     "state": "Utah",
-     "clicks": 3,
-     "spendUsd": 5.24
-    },
-    {
-     "state": "Arkansas",
-     "clicks": 3,
-     "spendUsd": 5.09
+     "state": "Missouri",
+     "clicks": 17,
+     "spendUsd": 26.94
     },
     {
      "state": "Michigan",
-     "clicks": 4,
-     "spendUsd": 4.58
+     "clicks": 22,
+     "spendUsd": 24.18
     },
     {
-     "state": "Idaho",
-     "clicks": 3,
-     "spendUsd": 4.11
+     "state": "South Carolina",
+     "clicks": 21,
+     "spendUsd": 22.11
+    },
+    {
+     "state": "Colorado",
+     "clicks": 14,
+     "spendUsd": 22.02
+    },
+    {
+     "state": "Virginia",
+     "clicks": 20,
+     "spendUsd": 21.48
+    },
+    {
+     "state": "Tennessee",
+     "clicks": 16,
+     "spendUsd": 21.05
+    },
+    {
+     "state": "Mississippi",
+     "clicks": 14,
+     "spendUsd": 20.83
+    },
+    {
+     "state": "Louisiana",
+     "clicks": 12,
+     "spendUsd": 20.62
+    },
+    {
+     "state": "Washington",
+     "clicks": 19,
+     "spendUsd": 19.94
+    },
+    {
+     "state": "New Jersey",
+     "clicks": 18,
+     "spendUsd": 19.64
+    },
+    {
+     "state": "Indiana",
+     "clicks": 14,
+     "spendUsd": 19.51
+    },
+    {
+     "state": "Minnesota",
+     "clicks": 16,
+     "spendUsd": 18.37
+    },
+    {
+     "state": "Oklahoma",
+     "clicks": 11,
+     "spendUsd": 17.91
+    },
+    {
+     "state": "Maryland",
+     "clicks": 13,
+     "spendUsd": 16.82
+    },
+    {
+     "state": "Connecticut",
+     "clicks": 11,
+     "spendUsd": 15.13
+    },
+    {
+     "state": "Alabama",
+     "clicks": 10,
+     "spendUsd": 14.77
+    },
+    {
+     "state": "Massachusetts",
+     "clicks": 16,
+     "spendUsd": 12.43
+    },
+    {
+     "state": "Arkansas",
+     "clicks": 8,
+     "spendUsd": 10.71
+    },
+    {
+     "state": "Utah",
+     "clicks": 9,
+     "spendUsd": 10.22
+    },
+    {
+     "state": "Arizona",
+     "clicks": 9,
+     "spendUsd": 10.2
+    },
+    {
+     "state": "Kansas",
+     "clicks": 9,
+     "spendUsd": 9.26
+    },
+    {
+     "state": "Iowa",
+     "clicks": 7,
+     "spendUsd": 7.98
+    },
+    {
+     "state": "West Virginia",
+     "clicks": 7,
+     "spendUsd": 7.34
     },
     {
      "state": "District of Columbia",
-     "clicks": 2,
-     "spendUsd": 3.42
+     "clicks": 5,
+     "spendUsd": 6.68
+    },
+    {
+     "state": "Idaho",
+     "clicks": 4,
+     "spendUsd": 5.52
     },
     {
      "state": "Nevada",
+     "clicks": 5,
+     "spendUsd": 5.46
+    },
+    {
+     "state": "Vermont",
+     "clicks": 4,
+     "spendUsd": 3.49
+    },
+    {
+     "state": "New Mexico",
+     "clicks": 5,
+     "spendUsd": 3.04
+    },
+    {
+     "state": "Rhode Island",
      "clicks": 2,
-     "spendUsd": 2.39
+     "spendUsd": 2.54
+    },
+    {
+     "state": "Hawaii",
+     "clicks": 2,
+     "spendUsd": 2.44
     },
     {
      "state": "Wyoming",
@@ -1575,29 +1634,14 @@
      "spendUsd": 2.39
     },
     {
-     "state": "Indiana",
+     "state": "Maine",
+     "clicks": 3,
+     "spendUsd": 1.59
+    },
+    {
+     "state": "New Hampshire",
      "clicks": 2,
-     "spendUsd": 2.37
-    },
-    {
-     "state": "West Virginia",
-     "clicks": 2,
-     "spendUsd": 2.34
-    },
-    {
-     "state": "Minnesota",
-     "clicks": 2,
-     "spendUsd": 2.33
-    },
-    {
-     "state": "Connecticut",
-     "clicks": 1,
-     "spendUsd": 1.74
-    },
-    {
-     "state": "Vermont",
-     "clicks": 1,
-     "spendUsd": 1.72
+     "spendUsd": 1.14
     },
     {
      "state": "Delaware",
@@ -1605,48 +1649,19 @@
      "spendUsd": 1.12
     },
     {
-     "state": "New Hampshire",
-     "clicks": 1,
-     "spendUsd": 0.65
-    },
-    {
      "state": "North Dakota",
      "clicks": 1,
      "spendUsd": 0.64
     },
     {
-     "state": "New Mexico",
-     "clicks": 1,
-     "spendUsd": 0.62
-    },
-    {
      "state": "Montana",
      "clicks": 1,
      "spendUsd": 0.53
-    },
-    {
-     "state": "Alaska",
-     "clicks": 0,
-     "spendUsd": 0
-    },
-    {
-     "state": "Hawaii",
-     "clicks": 0,
-     "spendUsd": 0
-    },
-    {
-     "state": "Maine",
-     "clicks": 0,
-     "spendUsd": 0
-    },
-    {
-     "state": "Rhode Island",
-     "clicks": 0,
-     "spendUsd": 0
     }
    ],
    "enrollmentsNote": "Post-split promo enrollments only (from 2026-11-09). No rows yet.",
-   "statePerformanceNote": "Last 7 days (Nov 18-24), Report editor, Region (User location). Total across the four live campaigns: 1,155 clicks, $1,447.72. CA campaigns resolve to CA metro-style regions (California / San Francisco Bay Area / Silicon Valley), not other states. SafeLink - CA Display - 0022 and SafeLink - CA Demand Gen - 0023 were paused and were not in this region report; prior rows kept."
+   "statePerformanceNote": "Nov 6-Dec 3 (pulled ~9:30 AM ET Dec 3), Report editor, Region (User location). Region view only; no city data this pull (prior city list kept).",
+   "devicesNote": "Dec 1-3 (Dec 3 partial), pulled ~9:30 AM ET Dec 3."
   },
   "ca_demand_gen": {
    "enrollments": 0,
@@ -1929,12 +1944,12 @@
    "costPerEnrollmentUsd": 22.81,
    "conversions": 0,
    "awaitingData": false,
-   "spendUsd": 265.34,
-   "clicks": 276,
-   "impressions": 5342,
-   "ctrPct": 5.17,
-   "avgCpcUsd": 0.96,
-   "status": "Enabled; Eligible (budget $40/day)",
+   "spendUsd": 294.77,
+   "clicks": 296,
+   "impressions": 5764,
+   "ctrPct": 5.14,
+   "avgCpcUsd": 1.0,
+   "status": "Enabled; Eligible (budget $20/day)",
    "dailyAds": [
     {
      "date": "2026-11-06",
@@ -2147,13 +2162,22 @@
     },
     {
      "date": "2026-12-02",
-     "impressions": 130,
-     "clicks": 11,
-     "spendUsd": 16.12,
-     "ctrPct": 8.46,
+     "impressions": 422,
+     "clicks": 20,
+     "spendUsd": 29.43,
+     "ctrPct": 4.74,
      "avgCpcUsd": 1.47,
+     "note": "Final per Google Ads (Dec 3 ~9:30 AM ET pull)."
+    },
+    {
+     "date": "2026-12-03",
+     "impressions": 79,
+     "clicks": 6,
+     "spendUsd": 8.77,
+     "ctrPct": 7.59,
+     "avgCpcUsd": 1.46,
      "partial": true,
-     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
+     "note": "Partial day, pulled ~9:30 AM ET Dec 3; not included in segment/overview totals yet."
     }
    ],
    "adGroupPerformance": [
@@ -2170,30 +2194,40 @@
    "devices": [
     {
      "device": "Mobile",
-     "clicks": 5,
-     "spendUsd": 4.9
+     "clicks": 68,
+     "spendUsd": 99.38
+    },
+    {
+     "device": "Computer",
+     "clicks": 4,
+     "spendUsd": 5.85
+    },
+    {
+     "device": "Tablet",
+     "clicks": 2,
+     "spendUsd": 2.97
     }
    ],
    "statePerformance": [
     {
      "state": "California (incl. Bay Area/Silicon Valley regions)",
-     "clicks": 85,
-     "spendUsd": 84.57,
+     "clicks": 270,
+     "spendUsd": 311.35,
      "regions": [
       {
        "state": "California",
-       "clicks": 69,
-       "spendUsd": 67.74
+       "clicks": 220,
+       "spendUsd": 250.07
       },
       {
        "state": "San Francisco Bay Area",
-       "clicks": 8,
-       "spendUsd": 7.93
+       "clicks": 36,
+       "spendUsd": 44.98
       },
       {
        "state": "Silicon Valley",
-       "clicks": 8,
-       "spendUsd": 8.9
+       "clicks": 14,
+       "spendUsd": 16.3
       }
      ]
     }
@@ -2239,7 +2273,8 @@
     ],
     "wasted": []
    },
-   "statePerformanceNote": "Last 7 days (Nov 18-24), Report editor, Region (User location). Total across the four live campaigns: 1,155 clicks, $1,447.72. CA campaigns resolve to CA metro-style regions (California / San Francisco Bay Area / Silicon Valley), not other states. SafeLink - CA Display - 0022 and SafeLink - CA Demand Gen - 0023 were paused and were not in this region report; prior rows kept."
+   "statePerformanceNote": "Nov 6-Dec 3 (pulled ~9:30 AM ET Dec 3), Report editor, Region (User location). Region view only; no city data this pull (prior city list kept).",
+   "devicesNote": "Dec 1-3 (Dec 3 partial), pulled ~9:30 AM ET Dec 3."
   },
   "tribal": {
    "enrollments": 8,
@@ -2345,22 +2380,31 @@
     },
     {
      "date": "2026-12-02",
-     "impressions": 51,
+     "impressions": 280,
+     "clicks": 27,
+     "spendUsd": 52.92,
+     "ctrPct": 9.64,
+     "avgCpcUsd": 1.96,
+     "note": "Final per Google Ads (Dec 3 ~9:30 AM ET pull)."
+    },
+    {
+     "date": "2026-12-03",
+     "impressions": 58,
      "clicks": 6,
-     "spendUsd": 9.75,
-     "ctrPct": 11.76,
-     "avgCpcUsd": 1.62,
+     "spendUsd": 12.14,
+     "ctrPct": 10.34,
+     "avgCpcUsd": 2.02,
      "partial": true,
-     "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
+     "note": "Partial day, pulled ~9:30 AM ET Dec 3; not included in segment/overview totals yet."
     }
    ],
    "awaitingData": false,
-   "spendUsd": 191.82,
-   "clicks": 165,
-   "impressions": 1774,
-   "ctrPct": 9.3,
-   "avgCpcUsd": 1.16,
-   "status": "Enabled; Eligible (budget $90/day)",
+   "spendUsd": 244.74,
+   "clicks": 192,
+   "impressions": 2054,
+   "ctrPct": 9.35,
+   "avgCpcUsd": 1.27,
+   "status": "Enabled; Eligible (budget $120/day)",
    "adGroupPerformance": [
     {
      "name": "Apply / Qualify",
@@ -2390,88 +2434,84 @@
    "statePerformance": [
     {
      "state": "Oklahoma",
-     "clicks": 71,
-     "spendUsd": 76.75
-    },
-    {
-     "state": "New Mexico",
-     "clicks": 14,
-     "spendUsd": 14.77
-    },
-    {
-     "state": "Washington",
-     "clicks": 6,
-     "spendUsd": 5.77
+     "clicks": 83,
+     "spendUsd": 90.41
     },
     {
      "state": "Alaska",
-     "clicks": 5,
-     "spendUsd": 5.39
+     "clicks": 31,
+     "spendUsd": 48.52
     },
     {
-     "state": "Minnesota",
-     "clicks": 5,
-     "spendUsd": 4.85
+     "state": "New Mexico",
+     "clicks": 28,
+     "spendUsd": 32.6
+    },
+    {
+     "state": "Washington",
+     "clicks": 24,
+     "spendUsd": 29.75
     },
     {
      "state": "Montana",
-     "clicks": 4,
-     "spendUsd": 4.25
+     "clicks": 12,
+     "spendUsd": 18.19
+    },
+    {
+     "state": "Minnesota",
+     "clicks": 13,
+     "spendUsd": 17.11
     },
     {
      "state": "South Dakota",
-     "clicks": 3,
-     "spendUsd": 3.21
+     "clicks": 12,
+     "spendUsd": 17.37
     },
     {
      "state": "Michigan",
-     "clicks": 3,
-     "spendUsd": 2.19
+     "clicks": 9,
+     "spendUsd": 12.17
     },
     {
      "state": "North Dakota",
-     "clicks": 1,
-     "spendUsd": 1.15
-    },
-    {
-     "state": "Nebraska",
-     "clicks": 0,
-     "spendUsd": 0
-    },
-    {
-     "state": "Utah",
-     "clicks": 0,
-     "spendUsd": 0
-    },
-    {
-     "state": "Wisconsin",
-     "clicks": 0,
-     "spendUsd": 0
+     "clicks": 6,
+     "spendUsd": 8.7
     },
     {
      "state": "Wyoming",
-     "clicks": 0,
-     "spendUsd": 0
+     "clicks": 5,
+     "spendUsd": 7.7
+    },
+    {
+     "state": "Wisconsin",
+     "clicks": 2,
+     "spendUsd": 3.08
+    },
+    {
+     "state": "Utah",
+     "clicks": 1,
+     "spendUsd": 1.09
     }
    ],
    "devices": [
     {
      "device": "Mobile",
-     "clicks": 21,
-     "spendUsd": 22.93
+     "clicks": 49,
+     "spendUsd": 90.8
     },
     {
      "device": "Computer",
-     "clicks": 3,
-     "spendUsd": 2.84
+     "clicks": 5,
+     "spendUsd": 9.08
     },
     {
      "device": "Tablet",
-     "clicks": 2,
-     "spendUsd": 2.17
+     "clicks": 1,
+     "spendUsd": 1.94
     }
    ],
-   "statePerformanceNote": "Last 7 days (Nov 18-24), Report editor, Region (User location). Total across the four live campaigns: 1,155 clicks, $1,447.72. CA campaigns resolve to CA metro-style regions (California / San Francisco Bay Area / Silicon Valley), not other states. SafeLink - CA Display - 0022 and SafeLink - CA Demand Gen - 0023 were paused and were not in this region report; prior rows kept."
+   "statePerformanceNote": "Nov 6-Dec 3 (pulled ~9:30 AM ET Dec 3), Report editor, Region (User location). Region view only; no city data this pull (prior city list kept).",
+   "devicesNote": "Dec 1-3 (Dec 3 partial), pulled ~9:30 AM ET Dec 3."
   }
  },
  "dailyAds": [
@@ -2690,13 +2730,22 @@
   },
   {
    "date": "2026-12-02",
-   "impressions": 181,
-   "clicks": 17,
-   "spendUsd": 25.87,
-   "ctrPct": 9.39,
-   "avgCpcUsd": 1.52,
+   "impressions": 1490,
+   "clicks": 127,
+   "spendUsd": 145.98,
+   "ctrPct": 8.52,
+   "avgCpcUsd": 1.15,
+   "note": "Final per Google Ads (Dec 3 ~9:30 AM ET pull); sum of 0021, 0020, 0017, 0024."
+  },
+  {
+   "date": "2026-12-03",
+   "impressions": 137,
+   "clicks": 12,
+   "spendUsd": 20.91,
+   "ctrPct": 8.76,
+   "avgCpcUsd": 1.74,
    "partial": true,
-   "note": "Partial day, pulled ~9:20 AM ET Dec 2; not included in segment/overview totals yet."
+   "note": "Partial day, pulled ~9:30 AM ET Dec 3; 0021 and 0020 had no impressions yet; not included in segment/overview totals yet."
   }
  ],
  "keywords": [
@@ -9622,6 +9671,210 @@
   },
   "stateDataNote_Dec2": " (User location) clicks/impr/cost, Nov25-Dec2, top by clicks (page 1 of 2; 14 more rows each <=1 click)\nCA 0021: California 365/2853/$502.21; SF Bay Area 48/474/$64.39; Silicon Valley 15/105/$19.49\nCA Competitors 0024: California 65/1728/$93.15; SF Bay Area 17/297/$24.18; Silicon Valley 4/89/$5.42\nTribal 0017: Alaska 17/304/$24.98; Washington 15/205/$18.24; New Mexico 13/153/$15.58; Oklahoma 12/151/$13.66; Minnesota 8/62/$12.26; South Dakota 6/83/$8.12; Montana 4/71/$5.40; Wyoming 4/23/$5.45; Michigan 3/65/$4.05; North Dakota 3/12/$3.12; Utah 1/30/$1.09; Wisconsin 1/7/$1.10\nUS ex CA 0020: Georgia 13/64/$6.74; N Carolina 12/73/$6.65; Florida 9/128/$5.73; Michigan 9/56/$5.14; Illinois 8/82/$4.02; Minnesota 8/25/$4.16; Massachusetts 6/42/$3.55; Connecticut 5/16/$2.53; Texas 5/34/$3.16; Washington 5/51/$2.65; Wisconsin 5/36/$2.78; Kentucky 4/39/$2.19; New Jersey 4/31/$2.39; S Carolina 4/38/$2.43\nCITIES (clicks/impr/cost): CA0021: Los Angeles 47/430/$67.89; Sacramento 19/108/$26.20; San Diego 17/113/$22.87; San Francisco 17/153/$21.39; Fresno 10/85/$14.01; Alhambra 8/15/$10.55; San Jose 8/74/$10.64; Modesto 7/54/$10.17; Murrieta 7/15/$8.85; Oakland 7/53/$10.77; Riverside 7/38/$9.56; Stockton 7/47/$8.92; Santa Fe Springs 6/13/$10.29\nCA Comp 0024: Los Angeles 10/290/$14.75; San Francisco 9/120/$12.32; Hemet 4/17/$5.96; Lodi 3/11/$4.49; Oildale 3/18/$4.46; Sacramento 3/73/$4.46; San Jose 3/77/$3.94\nTribal 0017: Anchorage 11/164/$16.59; Tulalip Bay 6/29/$6.73; Peralta 5/25/$5.23; Albuquerque 3/44/$5.06\nUS ex CA 0020: Houston 4/9/$2.52\n",
   "displayFlags_Dec2": "none (Display paused, no placements/data)",
-  "dec2PartialNote": "Dec 2 rows are partial (pulled ~9:20 AM ET): 0021 had $0 spend/0 impressions so far, 0020 $0, 0017 $9.75, 0024 $16.12. Dec 2 is excluded from segment and overview totals until final."
+  "dec2PartialNote": "Dec 2 rows are partial (pulled ~9:20 AM ET): 0021 had $0 spend/0 impressions so far, 0020 $0, 0017 $9.75, 0024 $16.12. Dec 2 is excluded from segment and overview totals until final.",
+  "pulledAt_Dec3_930am": "2026-12-03T09:30:00-05:00",
+  "adStatus_Dec3_930am": "0 disapproved. 1 ad in 0021 Seniors / disabled ad group is Eligible (Limited) for policy reason \"Government Documents and Official Services\" (89 impr, 15 clicks, $17.90 Nov 6-Dec 3). 0021 and 0020 limited by budget. 0022 Display and 0023 Demand Gen paused. Paused ad groups: Competitor terms (0021, 0020), Near me / providers (0021), Lifeline program (0021), Assurance Wireless (0021), Free government service (0020).",
+  "flaggedSearchTerms_Dec3_930am": "Nov 27-Dec 3 (report total 495 clicks / $597.95): competitor terms all in 0024 as intended: airtalk wireless $55.92, tag mobile $23.62, assurance wireless $11.85, airtalk wireless free phone $4.68, tagmobile $4.44. No competitor leakage or broadband/internet terms in the top 25 by cost.",
+  "campaigns_Dec1_Dec3": [
+   {
+    "campaign": "CA 0021",
+    "budget": 50,
+    "status": "Eligible (Limited by budget)",
+    "days": {
+     "Dec1": 62.64,
+     "Dec2": 53.12,
+     "Dec3": 0
+    }
+   },
+   {
+    "campaign": "US ex CA 0020",
+    "budget": 10,
+    "status": "Eligible (Limited by budget)",
+    "days": {
+     "Dec1": 10.68,
+     "Dec2": 10.51,
+     "Dec3": 0
+    }
+   },
+   {
+    "campaign": "Tribal ex CA 0017",
+    "budget": 120,
+    "status": "Eligible",
+    "days": {
+     "Dec1": 36.76,
+     "Dec2": 52.92,
+     "Dec3": 12.14
+    }
+   },
+   {
+    "campaign": "CA Competitors 0024",
+    "budget": 20,
+    "status": "Eligible",
+    "days": {
+     "Dec1": 70.0,
+     "Dec2": 29.43,
+     "Dec3": 8.77
+    }
+   }
+  ],
+  "topKeywordsByCost_Nov6_Dec3": [
+   [
+    "lifeline program (exact)",
+    "CA 0021 Lifeline program",
+    205,
+    300.73
+   ],
+   [
+    "\"list of free government cell phones\"",
+    "CA 0021 Near me",
+    142,
+    241.66
+   ],
+   [
+    "\"lifeline application\"",
+    "CA 0021 Apply",
+    141,
+    221.1
+   ],
+   [
+    "\"list of lifeline providers\"",
+    "CA 0021 Near me",
+    113,
+    192.86
+   ],
+   [
+    "\"lifeline government phone program\"",
+    "CA 0021 Lifeline program",
+    110,
+    171.51
+   ],
+   [
+    "airtalk wireless (exact)",
+    "CA Competitors 0024",
+    114,
+    135.01
+   ],
+   [
+    "lifeline program (exact)",
+    "US ex CA 0020",
+    160,
+    121.49
+   ],
+   [
+    "\"lifeline cellphones\"",
+    "CA 0021",
+    52,
+    90.55
+   ],
+   [
+    "\"list of free government phones\"",
+    "CA 0021 Near me",
+    53,
+    89.41
+   ],
+   [
+    "california lifeline (exact)",
+    "CA 0021",
+    73,
+    86.15
+   ]
+  ],
+  "adGroups_Dec1_Dec3_top": [
+   [
+    "Competitors 0024",
+    1539,
+    74,
+    108.2
+   ],
+   [
+    "Apply/sign up 0021",
+    537,
+    56,
+    60.07
+   ],
+   [
+    "General Lifeline 0017",
+    370,
+    29,
+    54.65
+   ],
+   [
+    "Apply/Qualify 0017",
+    222,
+    26,
+    47.17
+   ],
+   [
+    "Free govt phone 0021",
+    133,
+    23,
+    22.35
+   ],
+   [
+    "Lifeline program 0020",
+    289,
+    41,
+    19.13
+   ]
+  ],
+  "deviceSplit_Dec1_Dec3": {
+   "nationwide": {
+    "mobile": [
+     38,
+     17.05
+    ],
+    "computer": [
+     8,
+     3.76
+    ],
+    "tablet": [
+     1,
+     0.38
+    ]
+   },
+   "tribal": {
+    "mobile": [
+     49,
+     90.8
+    ],
+    "computer": [
+     5,
+     9.08
+    ],
+    "tablet": [
+     1,
+     1.94
+    ]
+   },
+   "ca_competitors": {
+    "mobile": [
+     68,
+     99.38
+    ],
+    "computer": [
+     4,
+     5.85
+    ],
+    "tablet": [
+     2,
+     2.97
+    ]
+   },
+   "ca_search": {
+    "mobile": [
+     103,
+     100.47
+    ],
+    "computer": [
+     10,
+     10.08
+    ],
+    "tablet": [
+     5,
+     5.21
+    ]
+   }
+  },
+  "note_Dec3": "Dec 2 now final and included in segment/overview totals. Dec 3 rows partial (~9:30 AM ET). 0024 spent $70.00 on Dec 1 vs a $20 budget (budgets now 0021 $50, 0020 $10, 0017 $120, 0024 $20; account $200/day). 0017 Tribal Lifeline ad group has $0.01 default max CPC. Competitors keywords show Below first page bid. Dec 3 CA 0021/0020 had no impressions at pull time (limited by budget; not investigated)."
  }
 }
